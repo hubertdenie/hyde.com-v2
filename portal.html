@@ -11,7 +11,7 @@
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
-<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-version')}catch(e){v=null}}if(v==='heavy')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js')})()</script>
+<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-version')}catch(e){v=null}}if(v==='heavy')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js');var go=function(){d.classList.add('rot-go')};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,1200)})()</script>
 </head>
 <body class="r1 r1--portal">
 <div class="switchbar" role="region" aria-label="Prototype version">
@@ -31,9 +31,8 @@
   <div class="hex" data-hex>
     <div class="hex__turn">
       <svg class="hex__svg" viewBox="0 0 188 214.8" aria-hidden="true" focusable="false">
-        <defs><linearGradient id="hexfill" x1="0" y1="0" x2="1" y2="1"><stop class="hex__a" offset="0"/><stop class="hex__b" offset="1"/></linearGradient></defs>
-        <path d="M90.31,1.01A7.38,7.38 0 0 1 97.69,1.01L184.29,51.01A7.38,7.38 0 0 1 187.98,57.40L187.98,157.40A7.38,7.38 0 0 1 184.29,163.79L97.69,213.79A7.38,7.38 0 0 1 90.31,213.79L3.71,163.79A7.38,7.38 0 0 1 0.02,157.40L0.02,57.40A7.38,7.38 0 0 1 3.71,51.01Z" fill="url(#hexfill)"/>
-        <path class="hex__edge" d="M90.31,1.01A7.38,7.38 0 0 1 97.69,1.01L184.29,51.01A7.38,7.38 0 0 1 187.98,57.40L187.98,157.40A7.38,7.38 0 0 1 184.29,163.79L97.69,213.79A7.38,7.38 0 0 1 90.31,213.79L3.71,163.79A7.38,7.38 0 0 1 0.02,157.40L0.02,57.40A7.38,7.38 0 0 1 3.71,51.01Z"/>
+        <defs><linearGradient id="hexline" x1="0.15" y1="0" x2="0.6" y2="1"><stop class="hex__a" offset="0"/><stop class="hex__b" offset="1"/></linearGradient></defs>
+        <path class="hex__edge" d="M90.31,1.01A7.38,7.38 0 0 1 97.69,1.01L184.29,51.01A7.38,7.38 0 0 1 187.98,57.40L187.98,157.40A7.38,7.38 0 0 1 184.29,163.79L97.69,213.79A7.38,7.38 0 0 1 90.31,213.79L3.71,163.79A7.38,7.38 0 0 1 0.02,157.40L0.02,57.40A7.38,7.38 0 0 1 3.71,51.01Z" fill="none" stroke="url(#hexline)"/>
       </svg>
     </div>
   </div>

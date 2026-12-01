@@ -11,7 +11,7 @@
 <link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-version')}catch(e){v=null}}if(v==='heavy')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js')})()</script>
+<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-version')}catch(e){v=null}}if(v==='heavy')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js');var go=function(){d.classList.add('rot-go')};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,1200)})()</script>
 </head>
 <body class="r1 r1--sub">
 <div class="switchbar" role="region" aria-label="Prototype version">
@@ -24,7 +24,7 @@
   <span class="visually-hidden" role="status" data-version-status></span>
 </div>
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<header class="top" data-top>
   <a class="logo" href="../index.html" aria-label="Hyde &amp; Associates, home">
     <svg class="logo__mark" viewBox="0 0 188 214.8" aria-hidden="true" focusable="false"><polygon points="94,7.4 180.6,57.4 180.6,157.4 94,207.4 7.4,157.4 7.4,57.4" fill="none" stroke="currentColor" stroke-width="14.76" stroke-linejoin="round"/></svg>
     <span class="logo__word">Hyde &amp; Associates</span>
@@ -40,7 +40,7 @@
         <li><a href="../index.html#contact">Contact</a></li>
     </ul>
   </nav>
-  <a class="btn btn--login top__cta" href="../portal.html">Client login <span class="btn__box"><svg class="icon icon--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
+  <a class="btn btn--line btn--login top__cta" href="../portal.html">Client login <span class="btn__box"><svg class="icon icon--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="11" width="14" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span></a>
   <details class="menu">
     <summary>Menu</summary>
     <nav aria-label="Primary, phone">
@@ -58,8 +58,13 @@
   </details>
 </header>
 <main id="main">
+<nav class="crumbs crumbs--article" aria-label="Breadcrumb">
+  <ol><li><a href="../index.html">Home</a></li><li><a href="../insights.html">Insights</a></li><li><span aria-current="page">WRC-27: what to prepare before Shanghai</span></li></ol>
+  <a class="crumbs__up" href="../insights.html"><svg class="arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M13 7H2M6 3L2 7l4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>Insights</span></a>
+</nav>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hydeandassociates.com/"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://hydeandassociates.com/insights.html"},{"@type":"ListItem","position":3,"name":"WRC-27: what to prepare before Shanghai","item":"https://hydeandassociates.com/insights/wrc-27-before-shanghai.html"}]}</script>
 <article class="article" aria-labelledby="article-h">
-  <p class="article__back"><a class="textlink" href="../insights.html">All insights</a></p>
+  <p class="article__back"><a class="backlink" href="../insights.html"><svg class="arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M13 7H2M6 3L2 7l4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>All insights</span></a></p>
   <p class="article__meta"><b>Spectrum</b><time datetime="2026-10-15">15 Oct 2026</time><span>2 min read</span><span class="draft" data-review data-need="Draft for Christian’s approval. The date shown is a placeholder until it is published.">Draft</span></p>
   <h1 id="article-h">WRC-27: what to prepare before Shanghai</h1>
   <p class="article__stand">The next World Radiocommunication Conference is expected to be satellite-heavy.</p>
@@ -81,7 +86,11 @@
     <p>With that map in hand, the outcome in Shanghai can be read against the network as it stands, and national changes can be followed as each administration implements them. The Frequency Explorer holds national frequency plans, searchable by country, frequency or service, and is a reasonable place to begin.</p>
   </div>
   <p class="article__also"><a class="textlink" id="linkedin-post" href="#linkedin-post">Also on LinkedIn</a> <span data-need="The address of the LinkedIn post for this article">[post URL]</span></p>
-  <a class="article__next" href="../insights/licence-maintenance.html"><span>Next</span><strong>Licence maintenance: the cost that grows with every country</strong><svg class="arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></a>
+  <nav class="article__nav" aria-label="More insights">
+    <a class="article__step article__step--prev" href="../insights/leo-changed-the-licence.html"><span><svg class="arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M13 7H2M6 3L2 7l4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>Previous article</span><strong>LEO changed the licence, not only the orbit</strong></a>
+    <a class="backlink article__all" href="../insights.html"><svg class="arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M13 7H2M6 3L2 7l4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span>All insights</span></a>
+    <a class="article__step article__step--next" href="../insights/licence-maintenance.html"><span>Next article<svg class="arrow" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M1 7h11M8 3l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.4"/></svg></span><strong>Licence maintenance: the cost that grows with every country</strong></a>
+  </nav>
 </article>
 </main>
 <footer class="foot">
@@ -91,7 +100,7 @@
       <p class="foot__big serif">Global licensing,<br>in practice.</p>
       <p class="foot__label foot__cities">Tallinn, Paris, Lisbon, Bangkok, Singapore</p>
       <div class="foot__social" data-heavy>
-        <a id="linkedin-foot" href="#linkedin-foot" data-need="The address of the firm’s LinkedIn page" aria-label="Hyde &amp; Associates on LinkedIn"><svg class="icon icon--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+        <a href="https://www.linkedin.com/company/hyde-&amp;-associates/" target="_blank" rel="noopener" aria-label="Hyde &amp; Associates on LinkedIn (opens in a new tab)"><svg class="icon icon--s" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
         <a href="mailto:hello@hydeandassociates.com" aria-label="Email hello@hydeandassociates.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
       </div>
     </div>
@@ -111,13 +120,13 @@
       <ul>
         <li><a href="../licensing.html">Telecoms and satellite licensing</a></li>
         <li><a href="../portal.html">Atlas client portal</a></li>
-        <li><a href="../index.html#tools">Licensing Assessment</a></li>
+        <li><a href="../index.html#finder">Licensing Assessment</a></li>
       </ul>
     </nav>
   </div>
   <p class="foot__ghost" aria-hidden="true">Hyde &amp; Associates</p>
 </footer>
-<a class="float" href="../index.html#contact" data-float data-heavy><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Contact</span></a>
+<a class="float" href="../index.html#contact" data-float data-heavy aria-label="Contact us"><span class="float__label" aria-hidden="true">Contact</span><svg class="float__hex" viewBox="0 0 188 214.8" aria-hidden="true" focusable="false"><path d="M90.31,1.01A7.38,7.38 0 0 1 97.69,1.01L184.29,51.01A7.38,7.38 0 0 1 187.98,57.40L187.98,157.40A7.38,7.38 0 0 1 184.29,163.79L97.69,213.79A7.38,7.38 0 0 1 90.31,213.79L3.71,163.79A7.38,7.38 0 0 1 0.02,157.40L0.02,57.40A7.38,7.38 0 0 1 3.71,51.01Z" fill="currentColor"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
 <script src="../assets/site.js" defer></script>
 </body>
 </html>
