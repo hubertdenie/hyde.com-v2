@@ -11,16 +11,16 @@
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
-<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-version')}catch(e){v=null}}if(v==='heavy')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js');var go=function(){d.classList.add('rot-go')};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,1200)})()</script>
+<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v==='full')v='heavy';if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-view')}catch(e){v=null}}if(v!=='light')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js');var go=function(){d.classList.add('rot-go')};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,1200)})()</script>
 </head>
 <body class="r1 r1--sub">
 <div class="switchbar" role="region" aria-label="Prototype version">
   <span class="switchbar__label" id="switch-label">Prototype view</span>
   <div class="seg" role="group" aria-labelledby="switch-label">
-    <button type="button" data-version="light" aria-pressed="true">Light</button>
-    <button type="button" data-version="heavy" aria-pressed="false">Heavy</button>
+    <button type="button" data-version="heavy" aria-pressed="true">Full</button>
+    <button type="button" data-version="light" aria-pressed="false">Light</button>
   </div>
-  <span class="switchbar__note">Light: the essentials. Heavy: adds people, insights and careers.</span>
+  <span class="switchbar__note">Full: the complete site. Light: the essentials only.</span>
   <span class="visually-hidden" role="status" data-version-status></span>
 </div>
 <a class="skip" href="#main">Skip to content</a>
@@ -192,7 +192,7 @@
 <!-- Contact: the full block -->
 <section class="contact" id="contact" aria-labelledby="contact-title">
   <div class="contact__text">
-    <h2 class="title serif" id="contact-title">Write to <span class="soft">the practice.</span></h2>
+    <h2 class="title serif" id="contact-title">Write <span class="soft">to us.</span></h2>
     <h3 class="label">Offices</h3>
     <dl class="contact__rows">
       <div><dt>Tallinn</dt><dd>Pikk 11-6, 10123 Tallinn, Estonia<span class="contact__tel"><a href="tel:+3726140190">+372 6 14 01 90</a></span></dd></div>
@@ -230,7 +230,6 @@
 <footer class="foot">
   <div class="foot__top">
     <div class="foot__lead">
-      <p class="foot__label">Hyde &amp; Associates, 2026</p>
       <p class="foot__big serif">Global licensing,<br>in practice.</p>
       <p class="foot__label foot__cities">Tallinn, Paris, Lisbon, Bangkok, Singapore</p>
       <div class="foot__social" data-heavy>
@@ -259,6 +258,7 @@
     </nav>
   </div>
   <p class="foot__ghost" aria-hidden="true">Hyde &amp; Associates</p>
+  <p class="foot__base">© Hyde &amp; Associates, 2026</p>
 </footer>
 <a class="float" href="index.html#contact" data-float data-heavy aria-label="Contact us"><span class="float__label" aria-hidden="true">Contact</span><svg class="float__hex" viewBox="0 0 188 214.8" aria-hidden="true" focusable="false"><path d="M90.31,1.01A7.38,7.38 0 0 1 97.69,1.01L184.29,51.01A7.38,7.38 0 0 1 187.98,57.40L187.98,157.40A7.38,7.38 0 0 1 184.29,163.79L97.69,213.79A7.38,7.38 0 0 1 90.31,213.79L3.71,163.79A7.38,7.38 0 0 1 0.02,157.40L0.02,57.40A7.38,7.38 0 0 1 3.71,51.01Z" fill="currentColor"/></svg><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
 <script src="assets/site.js" defer></script>

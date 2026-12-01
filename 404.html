@@ -11,16 +11,16 @@
 <link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
-<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-version')}catch(e){v=null}}if(v==='heavy')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js');var go=function(){d.classList.add('rot-go')};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,1200)})()</script>
+<script>(function(){var d=document.documentElement,q=new URLSearchParams(location.search),v=q.get('v');if(v==='full')v='heavy';if(v!=='heavy'&&v!=='light'){try{v=localStorage.getItem('hyde-view')}catch(e){v=null}}if(v!=='light')d.classList.add('v-heavy');if(q.get('review')==='1')d.classList.add('review');d.classList.add('js');var go=function(){d.classList.add('rot-go')};if(document.fonts&&document.fonts.ready){document.fonts.ready.then(go)}setTimeout(go,1200)})()</script>
 </head>
 <body class="r1 r1--sub">
 <div class="switchbar" role="region" aria-label="Prototype version">
   <span class="switchbar__label" id="switch-label">Prototype view</span>
   <div class="seg" role="group" aria-labelledby="switch-label">
-    <button type="button" data-version="light" aria-pressed="true">Light</button>
-    <button type="button" data-version="heavy" aria-pressed="false">Heavy</button>
+    <button type="button" data-version="heavy" aria-pressed="true">Full</button>
+    <button type="button" data-version="light" aria-pressed="false">Light</button>
   </div>
-  <span class="switchbar__note">Light: the essentials. Heavy: adds people, insights and careers.</span>
+  <span class="switchbar__note">Full: the complete site. Light: the essentials only.</span>
   <span class="visually-hidden" role="status" data-version-status></span>
 </div>
 <a class="skip" href="#main">Skip to content</a>
@@ -67,7 +67,6 @@
 <footer class="foot">
   <div class="foot__top">
     <div class="foot__lead">
-      <p class="foot__label">Hyde &amp; Associates, 2026</p>
       <p class="foot__big serif">Global licensing,<br>in practice.</p>
       <p class="foot__label foot__cities">Tallinn, Paris, Lisbon, Bangkok, Singapore</p>
       <div class="foot__social" data-heavy>
@@ -96,6 +95,7 @@
     </nav>
   </div>
   <p class="foot__ghost" aria-hidden="true">Hyde &amp; Associates</p>
+  <p class="foot__base">© Hyde &amp; Associates, 2026</p>
 </footer>
 
 <script src="assets/site.js" defer></script>

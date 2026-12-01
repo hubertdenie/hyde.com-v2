@@ -176,18 +176,18 @@
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
   var each = function (sel, fn, scope) { Array.prototype.forEach.call((scope || document).querySelectorAll(sel), fn); };
 
-  // ---- Light / Heavy. ?v=heavy or ?v=light wins; then the viewer's last choice; Light by default.
-  function remember(v) { try { localStorage.setItem('hyde-version', v); } catch (e) { /* private mode: the choice lasts for this page only */ } }
-  function recall() { try { return localStorage.getItem('hyde-version'); } catch (e) { return null; } }
+  // ---- Full / Light (internally 'heavy' / 'light'). ?v=full, ?v=heavy or ?v=light wins; then the viewer's last choice; Full by default.
+  function remember(v) { try { localStorage.setItem('hyde-view', v); } catch (e) { /* private mode: the choice lasts for this page only */ } }
+  function recall() { try { return localStorage.getItem('hyde-view'); } catch (e) { return null; } }
   function setVersion(v, announce) {
     root.classList.toggle('v-heavy', v === 'heavy');
     each('[data-version]', function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-version') === v)); });
     remember(v);
-    if (announce) each('[data-version-status]', function (s) { s.textContent = (v === 'heavy' ? 'Heavy' : 'Light') + ' version shown.'; });
+    if (announce) each('[data-version-status]', function (s) { s.textContent = (v === 'heavy' ? 'Full' : 'Light') + ' version shown.'; });
     window.dispatchEvent(new Event('resize'));
   }
-  var asked = query.get('v');
-  setVersion(asked === 'heavy' || asked === 'light' ? asked : (recall() === 'heavy' ? 'heavy' : 'light'), false);
+  var asked = query.get('v'); if (asked === 'full') asked = 'heavy';
+  setVersion(asked === 'heavy' || asked === 'light' ? asked : (recall() === 'light' ? 'light' : 'heavy'), false);
   each('[data-version]', function (b) {
     b.addEventListener('click', function () { setVersion(b.getAttribute('data-version'), true); });
   });
